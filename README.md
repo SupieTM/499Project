@@ -70,7 +70,7 @@ The script will output a new photo. This photo will be of the object with the ba
 ## Compiling into an executable 
 We used [Nuitka](https://Nuitka.net) to compile python code into a C executable. 
 
-### Current Application Objectives
+## Current Application Objectives
 - Establish a method to connect with the in-house execution system and the applictaion.
 - The obj extractor (and potentially the id) should explore finding ways to extract induviudal objects from input pictures that contain many object.
 - General optimizations for speed.
