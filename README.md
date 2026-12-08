@@ -7,7 +7,7 @@ This application allows the user to take pictures of castings, match them to a p
 
 ## Usage Guide 
 A requirements.txt is provided to quickly install the required dependencies. 
-Before beginning the user should move any important CAD files to the `cad_files` folder. 
+Before beginning the user should create a `cad_files` folder within the top level director and store any key CAD models in there. 
 
 Create the CAD images required for the matching process. <br>
 `python part_identifier.py build --cad-dir cad_files`
@@ -15,6 +15,12 @@ Create the CAD images required for the matching process. <br>
 Start the web server, and go to the local host address `127.0.0.1:5000`. This is a testing environment, the website should ideally be hosted on a server rather than a local host. <br>
 `python server.py `
 
+Then following the instructions given on the page the user should be able to successfully match photos of a castings to the castings CAD model. 
+> 1. Start a new check-in.
+> 2. Take one close-up of the identification number.
+> 3. Take four pictures of the casing, one from each corner.
+> 4. Review the identification result and confidence.
+> 5. Confirm or correct the matched casing and submit.
 
 ## Individual Usage Guides 
 ### part_identifier.py <br>
@@ -60,3 +66,12 @@ Runs as a command line script <br>
 `python ./objIdentifier.py imagePath ` <br>
 
 The script will output a new photo. This photo will be of the object with the background removed. 
+
+## Compiling into an executable 
+We used [Nuitka](https://Nuitka.net) to compile python code into a C executable. 
+
+### Current Application Objectives
+- Establish a method to connect with the in-house execution system and the applictaion.
+- The obj extractor (and potentially the id) should explore finding ways to extract induviudal objects from input pictures that contain many object.
+- General optimizations for speed.
+- The user should be able to put in as many inputs as needed. The user should be able to input more castings while the previous ones are running. 
