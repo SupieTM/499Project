@@ -41,9 +41,9 @@ Pipeline <br>
 
 Command line <br>
   `python part_identifier.py build  [--cad-dir DIR]` <br>
-  `python part_identifier.py query photo1.png photo2.png photo3.png photo4.png
-         [--parts 2299_61 2299_71]  # limit to the parts expected in this delivery 
-         [--json result.json] `
+  `python part_identifier.py query photo1.png photo2.png photo3.png photo4.png` <br>
+         `[--parts 2299_61 2299_71]  # limit to the parts expected in this delivery ` <br>
+         `[--json result.json]`
 
 Python <br>
   `from part_identifier import PartIdentifier` <br>
